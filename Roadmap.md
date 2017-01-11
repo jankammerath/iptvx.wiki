@@ -18,11 +18,19 @@ This page describes the development roadmap and the result of each milestone. It
 * Each stream output can also be a local file
 
 ## Alpha 0.3 - "Product Basics"
+
 * Playlists can be configured for a stream
 * JS-API object and information on playlist and playback
 * JS-API to switch app, stream, playlist
 * JS-API able to query any URL (no domain restriction)
 * JS-API able to manipulate configuration
+* SDL-window user input redirected to WebKit or JS-API
 * Control of application through STDIN
 * Playback of Shell or other Application STDOUT
 * Streams can be displayed and/ or recorded to disk
+
+## Alpha 0.4 - "Product Finalisation"
+
+* Configurable internal web server for streaming
+* HTTP streaming to clients with _m3u8_ playlists
+* Basic configuration and tv JS app
