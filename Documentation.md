@@ -1,1 +1,1 @@
-Welcome to the iptvx wiki!
+This documentation will be updated as the development proceeds.
