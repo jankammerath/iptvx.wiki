@@ -18,5 +18,11 @@ This page describes the development roadmap and the result of each milestone. It
 * Each stream output can also be a local file
 
 ## Alpha 0.3 - "Product Basics"
-* JS API to video player for info and control
+* Playlists can be configured for a stream
+* JS-API object and information on playlist and playback
+* JS-API to switch app, stream, playlist
+* JS-API able to query any URL (no domain restriction)
+* JS-API able to manipulate configuration
 * Control of application through STDIN
+* Playback of Shell or other Application STDOUT
+* Streams can be displayed and/ or recorded to disk
