@@ -12,7 +12,11 @@ This page describes the development roadmap and the result of each milestone. It
 * Playback of HTTP streams and files
 * Implement _libconfig_ for configuration
 * Configuration through _config file_ or _argv_
-* Handle multiple streams in parallel
+* Handle multiple streams and apps in parallel
 * Display in SDL window becomes optional
 * Ability to configure default stream for SDL window
 * Each stream output can also be a local file
+
+## Alpha 0.3 - "Product Basics"
+* JS API to video player for info and control
+* Control of application through STDIN
