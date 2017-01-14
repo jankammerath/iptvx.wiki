@@ -5,7 +5,7 @@ This page describes the development roadmap and the result of each milestone. It
 * Take source video and html file from _argv_
 * Play the defined local video file
 * Overlay the webkit snapshot/cast of the html file
-* Output it on the SDL window
+* Output it on the window
 
 ## Alpha 0.2 - "Prototype to Product"
 
@@ -13,8 +13,8 @@ This page describes the development roadmap and the result of each milestone. It
 * Implement _libconfig_ for configuration
 * Configuration through _config file_ or _argv_
 * Handle multiple streams and apps in parallel
-* Display in SDL window becomes optional
-* Ability to configure default stream for SDL window
+* Display in window becomes optional
+* Ability to configure default stream for window
 * Each stream output can also be a local file
 
 ## Alpha 0.3 - "Product Basics"
