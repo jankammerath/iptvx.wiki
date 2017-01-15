@@ -1,7 +1,6 @@
 There is a working prototype implementation code available now which uses SDL and LibVLC.
 
-`
-/* libSDL and libVLC sample code
+`/* libSDL and libVLC sample code
  * Copyright © 2008 Sam Hocevar <sam@zoy.org>
  * license: [http://en.wikipedia.org/wiki/WTFPL WTFPL] */
 
@@ -197,5 +196,4 @@ int main(int argc, char *argv[])
     SDL_Quit();
 
     return 0;
-}
-`
+}`
