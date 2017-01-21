@@ -11,11 +11,7 @@ This page describes the development roadmap and the result of each milestone. It
 
 * Playback of HTTP streams and files
 * Implement _libconfig_ for configuration
-* Configuration through _config file_ or _argv_
-* Handle multiple streams and apps in parallel
-* Display in window becomes optional
-* Ability to configure default stream for window
-* Each stream output can also be a local file
+* Configuration through _config file_
 
 ## Alpha 0.3 - "Product Basics"
 
