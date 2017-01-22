@@ -12,16 +12,13 @@ This page describes the development roadmap and the result of each milestone. It
 * Playback of HTTP streams and files
 * Implement _libconfig_ for configuration
 * Configuration through _config file_
+* SDL-window user input redirected to WebKit
 
 ## Alpha 0.3 - "Product Basics"
 
-* Playlists can be configured for a stream
-* JS-API object and information on playlist and playback
-* JS-API to switch app, stream, playlist
-* JS-API able to query any URL (no domain restriction)
-* JS-API able to manipulate configuration
-* SDL-window user input redirected to WebKit or JS-API
-* Control of application through STDIN
+* TV channels can be configured through config file
+* EPG can be loaded from XMLTV files
+* JS-API object with media info and EPG
 * Playback of Shell or other Application STDOUT
 * Streams can be displayed and/ or recorded to disk
 
