@@ -8,7 +8,7 @@ This page describes the development roadmap and the result of each milestone. It
 * Output it on the window
 
 ## Alpha 0.2 - "Prototype to Product"
-
+**Finalised on 2017-01-22**
 * Playback of HTTP streams and files
 * Implement _libconfig_ for configuration
 * Configuration through _config file_
