@@ -13,3 +13,6 @@ Libraries under the MIT can be changed or distributed as that license is fully c
 * MIT license: https://opensource.org/licenses/MIT
 * LGPLv2.1 license: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.en.html
 
+## Commercial use
+
+The general intention is to allow commercial use of iptvx, especially on embedded hardware as long as it complies with the boundaries defined in the Apache License 2.0 and does not violate the licenses of the libraries mentioned above. Especially when shipped it needs to comply with the license of the respective libraries in addition to the Apache License 2.0 which includes but is not limited to shipping the license documents for example.
