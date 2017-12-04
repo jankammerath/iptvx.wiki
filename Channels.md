@@ -50,6 +50,6 @@ Defines the URL of the video/audio stream that represents the channel. It is a s
 `url = "http://myprovider.tld/mychannel.ts"`
 
 ### urlShell
-Is the same as _url_ with the exception that its value is supposed to be a shell script or application that returns the streaming URL as output on _STDOUT_. The executed script needs to terminate in order for iptvx to continue and finish reading the _STDOUT_ output. No other output and no new-line output shall be returned by this script. In the below example the script _getchannel_ is called and gets the parameter _mychannel_ passed. Technically iptvx uses _popen_, _fgets_ and _pclose_ to execute, read _STDOUT_ and close the process when finished.
+Is the same as _url_ with the exception that its value is supposed to be a shell script or application that returns the streaming URL as output on _STDOUT_. The executed script needs to terminate in order for iptvx to continue and finish reading the _STDOUT_ output. No other output and no new-line output shall be returned by this script. In the below example the script _getchannel_ is called and gets the parameter _mychannel_ passed. Technically iptvx uses _popen_, _fgets_ and _pclose_ to execute, read _STDOUT_ and close the process when finished. The _urlShell_ setting is only used by iptvx when the _url_ value of the channel is not present, otherwise when _url_ is present the setting _urlShell_ will be ignored.
 
-`url = "getchannel mychannel"`
+`urlShell = "getchannel mychannel"`
