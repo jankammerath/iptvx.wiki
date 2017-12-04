@@ -30,6 +30,16 @@ The above channel uses shell scripts to retrieve the channel url and the epg dat
 As seen above, there are a number of ways to configure a channel. The basic and simplest version is to define the URL of the streaming video/ audio source and the URL of the XMLTV file for the EPG. In this section you will find an explanation of all possible configuration settings and when to use or avoid them.
 
 ### default
-Default is a simple boolean (_true_ or _false_) value that indicates whether this is channel iptvx shall show upon start. It is practically the default channel.
+A simple boolean (_true_ or _false_) value that indicates whether this is channel iptvx shall show upon start. It is practically the default channel.
 
 `default = true`
+
+### name
+The visual name of the channel to be used in the user interface, the channel list and any other situation to identify the channel itself. It can be any value, but certain characters might cause trouble.
+
+`name = "My Channel"`
+
+### logoFile
+Filename of the image file that represents the channel logo and can be found in the data directory within the _logo_ subdirectory. Any images that can be displayed by a WebKit-browser are ok, but it is highly recommended to use SVG vector images or at least PNG images for better quality. Non-SVG images that are too large can dramatically impact the overall performance of the application as it needs to constantly render the images.
+
+`logoFile = "mychannel.svg"`
