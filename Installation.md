@@ -15,3 +15,27 @@ Pre-built packages can be found on the [[Packages]] page and the installation sh
 If you download an RPM- oder Deb-package with your browser, it may already provide your systems package manager as a suggestion to use for the installation of the package.
 
 ## Compiling yourself
+
+You can find all released source-code tarballs in the [releases](/jankammerath/iptvx/releases) section. Alternatively you can also clone the git repository's master branch as it is always considered stable. However stability of the master branch cannot be guaranteed and it is recommended to use a released tarball. The following instructions allow you to compile the tar ball.
+
+1. Download the desired tarball with the source
+
+`wget https://github.com/jankammerath/iptvx/archive/v0.41.tar.gz`
+
+2. Unpack the downloaded tarball using tar
+
+`tar xvzf iptvx-0.41.tar.gz`
+
+3. Of course, move into the unpacked directory
+
+`cd iptvx-0.41`
+
+4. Execute make to build the binary
+
+`make`
+
+5. Execute the make installation command
+
+`make install`
+
+It is a very rare occasion that source code you compile from other people like me does so free of errors at the first try. The most common problem are missing libraries and their development versions that you need during build time. The [[License]] page gives an overview of all external libraries used, just in case you might have missed to install one. You of course will also need the compiler _gcc_ as well as _pkg-config_ and _make_ installed. 
