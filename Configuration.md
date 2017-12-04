@@ -1,4 +1,4 @@
-Your iptvx installation comes with a number of different configuration options. There are key files in your system's configuration paths to instruct iptvx on how to behave, where to obtain files and what to do. The following directories can contain iptvx configuration files and these files are also taken in the following order or priorities.
+Your iptvx installation comes with a number of different configuration options. There are key files in your system's configuration paths to instruct iptvx on how to behave, where to obtain files and what to do. The following directories can contain iptvx configuration files and these files are also taken in the following order or priorities. As a side-note: iptvx uses libconfig and follows the [libconfig syntax](http://www.hyperrealm.com/libconfig/libconfig_manual.html#Configuration-Files).
 
 1. Users' home under _~user/.iptvx/_ 
 2. Your system config dir under _/etc/iptvx/_
