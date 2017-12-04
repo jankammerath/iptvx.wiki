@@ -30,4 +30,11 @@ Define the width and the height of the window the application works in. The defa
 
 `height = 720`
 
+### fullscreen
+
+The fullscreen settings can be _true_ or _false_ and defines whether the application starts in fullscreen or not. Please also see the [[Usage]] page on how to switch fullscreen during runtime. The default of this setting is _false_.
+
+`fullscreen = false`
+
+
 ## channels.conf
