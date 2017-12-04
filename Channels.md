@@ -43,3 +43,6 @@ The visual name of the channel to be used in the user interface, the channel lis
 Filename of the image file that represents the channel logo and can be found in the data directory within the _logo_ subdirectory. Any images that can be displayed by a WebKit-browser are ok, but it is highly recommended to use SVG vector images or at least PNG images for better quality. Non-SVG images that are too large can dramatically impact the overall performance of the application as it needs to constantly render the images.
 
 `logoFile = "mychannel.svg"`
+
+### url
+Defines the URL of the video/audio stream that represents the channel. It is a simple text value that is passed to the underlying VLC library to play the stream. The decision was made for [LibVLC](https://wiki.videolan.org/LibVLC/) not just because it is easy to implement and provides great support, but also because it supports a massive amount of streaming services, codecs and formats.
