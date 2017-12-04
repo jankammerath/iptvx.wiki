@@ -43,3 +43,17 @@ Defines how many hours of EPG content will be stored on the local disk in the _e
 `epg_hours = 72`
 
 ## channels.conf
+
+The channels.conf file is included by the iptvx.conf file with an _include_ directive at the end of it. You always need to ensure that this include directive exists. If you want each individual user in your system to also have individual channels.conf files, you need to provide them an individual iptvx.conf file as well. A simple file with only one channel would look like the following.
+
+```
+channels = ({
+	default = true,
+	name = "Das Erste",
+	url = "http://live-lh.daserste.de/i/daserste_de@91204/index_2692_av-b.m3u8?sd=10&rebase=on",
+	logoFile = "ard.svg",
+	epgUrl = "http://xmltv.xmltv.se/daserste.de_%Y-%m-%d.xml"
+});
+```
+
+All channels are sorted the way they are sorted within this channels.conf file. Based on libconfig, it follows the pattern `channels = ({channel1},{channel2},{channel3});` and in your own interest you should keep it clean and readable.
