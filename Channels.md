@@ -24,3 +24,7 @@ channels = ({
 ```
 
 The above channel uses shell scripts to retrieve the channel url and the epg data. This was implemented to support more complex streaming or data sources that the basic implementation of iptvx might not support. For this channel iptvx will execute the shell command in _urlShell_ and expects that to output the streaming URL to _STDOUT_. The same applies to _epgShell_ where that script or application is expected to output all XMLTV-compliant XML-data to _STDOUT_ which is then sotred in the file defined in _epgFile_ within the _epg_ subdirectory of the _data_ directory.
+
+## Channel configuration
+
+As seen above, there are a number of ways to configure a channel. The basic and simplest version is to define the URL of the streaming video/ audio source and the URL of the XMLTV file for the EPG. In this section you will find an explanation of all possible configuration settings and when to use or avoid them.
