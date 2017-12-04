@@ -44,29 +44,4 @@ Defines how many hours of EPG content will be stored on the local disk in the _e
 
 ## channels.conf
 
-The channels.conf file is included by the iptvx.conf file with an _include_ directive at the end of it. You always need to ensure that this include directive exists. If you want each individual user in your system to also have individual channels.conf files, you need to provide them an individual iptvx.conf file as well. A simple file with only one channel would look like the following.
-
-```
-channels = ({
-	default = true,
-	name = "My Channel",
-	url = "http://myprovider.tld/mychannel.m3u8",
-	logoFile = "mychannel.svg",
-	epgUrl = "http://myprovider.tld/xmltv/mychannel_%Y-%m-%d.xml"
-});
-```
-
-All channels are sorted the way they are sorted within this channels.conf file. Based on libconfig, it follows the pattern `channels = ({channel1},{channel2},{channel3});` and in your own interest you should keep it clean and readable. A more complex channel can also look like the following example.
-
-```
-channels = ({
-	default = true,
-	name = "My Complicated Channel",
-	urlShell = "getchannel mycomplicatedchannel",
-	logoFile = "mycomplicatedchannel.svg",
-	epgShell = "getxmltv mycomplicatedchannel",
-	epgFile = "mycomplicatedchannel_%Y-%m-%d.xml"
-});
-```
-
-The above channel uses shell scripts to retrieve the channel url and the epg data. This was implemented to support more complex streaming or data sources that the basic implementation of iptvx might not support. For this channel iptvx will execute the shell command in _urlShell_ and expects that to output the streaming URL to _STDOUT_. The same applies to _epgShell_ where that script or application is expected to output all XMLTV-compliant XML-data to _STDOUT_ which is then sotred in the file defined in _epgFile_ within the _epg_ subdirectory of the _data_ directory.
+The channels.conf file is included by the iptvx.conf file with an _include_ directive at the end of it. You always need to ensure that this include directive exists. If you want each individual user in your system to also have individual channels.conf files, you need to provide them an individual iptvx.conf file as well. For the documentation of the channels.conf file, please see the [[Channels]] page.
