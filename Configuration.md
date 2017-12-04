@@ -36,5 +36,10 @@ The fullscreen settings can be _true_ or _false_ and defines whether the applica
 
 `fullscreen = false`
 
+### epg_hours
+
+Defines how many hours of EPG content will be stored on the local disk in the _epg_ directory. The default value is _72_, but it depends on your EPG provider on how many hours are generally provided and how it is configured in the _channels.conf_ configuration file. The more EPG data is stored and used, the slower the application will get as it needs to process and render all the epg information. Should you encounter performance issues, try lowering the value to _24_.
+
+`epg_hours = 72`
 
 ## channels.conf
