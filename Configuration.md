@@ -49,10 +49,10 @@ The channels.conf file is included by the iptvx.conf file with an _include_ dire
 ```
 channels = ({
 	default = true,
-	name = "Das Erste",
-	url = "http://live-lh.daserste.de/i/daserste_de@91204/index_2692_av-b.m3u8?sd=10&rebase=on",
-	logoFile = "ard.svg",
-	epgUrl = "http://xmltv.xmltv.se/daserste.de_%Y-%m-%d.xml"
+	name = "My Channel",
+	url = "http://myprovider.tld/mychannel.m3u8",
+	logoFile = "mychannel.svg",
+	epgUrl = "http://myprovider.tld/xmltv/mychannel_%Y-%m-%d.xml"
 });
 ```
 
