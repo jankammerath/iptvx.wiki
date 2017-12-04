@@ -18,7 +18,7 @@ The app line defines the path where the HTML5/JavaScript/CSS frontend applicatio
 
 ### data
 
-Defines where the EPG data and channel logos are stored in. The directory should contain an _epg_ and a _logo_ subdirectory.
+Defines where the EPG data and channel logos are stored in. The directory should contain an _epg_ and a _logo_ subdirectory. The _epg_ subdirectory needs to be write-enabled as the application stores all loaded epg files in there. 
 
 `data = "/var/iptvx/data"`
 
