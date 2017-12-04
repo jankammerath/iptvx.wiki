@@ -45,4 +45,11 @@ Filename of the image file that represents the channel logo and can be found in 
 `logoFile = "mychannel.svg"`
 
 ### url
-Defines the URL of the video/audio stream that represents the channel. It is a simple text value that is passed to the underlying VLC library to play the stream. The decision was made for [LibVLC](https://wiki.videolan.org/LibVLC/) not just because it is easy to implement and provides great support, but also because it supports a massive amount of streaming services, codecs and formats.
+Defines the URL of the video/audio stream that represents the channel. It is a simple text value that is passed to the underlying VLC library to play the stream. The decision was made for [LibVLC](https://wiki.videolan.org/LibVLC/) not just because it is easy to implement and provides great support, but also because it supports a massive amount of streaming services, codecs and formats. If VLC on your system plays your streaming URL, then it is almost certain that iptvx will do as well. The intended use of iptvx is primarily HTTP, but it is flexbile to support any URL that VLC accepts.
+
+`url = "http://myprovider.tld/mychannel.ts"`
+
+### urlShell
+Is the same as _url_ with the exception that its value is supposed to be a shell script or application that returns the streaming URL as output on _STDOUT_. The executed script needs to terminate in order for iptvx to continue and finish reading the _STDOUT_ output. No other output and no new-line output shall be returned by this script. In the below example the script _getchannel_ is called and gets the parameter _mychannel_ passed. Technically iptvx uses _popen_, _fgets_ and _pclose_ to execute, read _STDOUT_ and close the process when finished.
+
+`url = "getchannel mychannel"`
