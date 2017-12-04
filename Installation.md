@@ -39,3 +39,7 @@ You can find all released source-code tarballs in the [releases](/jankammerath/i
 `make install`
 
 It is a very rare occasion that source code you compile from other people like me does so free of errors at the first try. The most common problem are missing libraries and their development versions that you need during build time. The [[License]] page gives an overview of all external libraries used, just in case you might have missed to install one. You of course will also need the compiler _gcc_ as well as _pkg-config_ and _make_ installed. 
+
+## Compiling yourself with a cloned git
+
+People cloning git repositories should be well aware of the fundamentals of _git_ as well as compiling with _gcc_. Just to ensure the documentation fully covers all possible methods, it is covered here. Compiling the master branch off the cloned git repository is only recommended for advanced or expert users. It follows the same instructions as above, but besides the tarball, its unpacking you clone the git repository.
