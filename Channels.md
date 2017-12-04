@@ -28,3 +28,8 @@ The above channel uses shell scripts to retrieve the channel url and the epg dat
 ## Channel configuration
 
 As seen above, there are a number of ways to configure a channel. The basic and simplest version is to define the URL of the streaming video/ audio source and the URL of the XMLTV file for the EPG. In this section you will find an explanation of all possible configuration settings and when to use or avoid them.
+
+### default
+Default is a simple boolean ('true' or 'false') value that indicates whether this is channel iptvx shall show upon start. It is practically the default channel.
+
+`default = true`
