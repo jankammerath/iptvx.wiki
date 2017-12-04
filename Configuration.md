@@ -12,7 +12,7 @@ This file is the main application configuration file and contains all bits and p
 
 ### app
 
-The app line defines the path where the HTML5/JavaScript/CSS frontend application code can be found in.
+The app line defines the path where the HTML5/JavaScript/CSS frontend application code can be found in. This setting needs to point directly to the corresponding HTML-page that includes all the JS and CSS files.
 
 `app = "/var/iptvx/app/app.html"`
 
