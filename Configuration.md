@@ -4,4 +4,30 @@ Your iptvx installation comes with a number of different configuration options. 
 2. Your system config dir under _/etc/iptvx/_
 3. The _cfg/_ directory in the working directory
 
-In short that means if iptvx cannot find a user configuration file, it will use the system-wide configuration file and if that is not present it will check the current working directory. The third option was mainly used for development purposes.
+In short that means if iptvx cannot find a user configuration file, it will use the system-wide configuration file and if that is not present it will check the current working directory. The third option was mainly used for development purposes. Default installations will always use the system-wide configuration and that is also the recommended approach.
+
+## iptvx.conf
+
+This file is the main application configuration file and contains all bits and pieces for the main application to run. Each installation comes with a standard configuration that should work out of the box. The order of the settings does not matter. The configuration file itself is documented and mostly self-explanatory.
+
+### app
+
+The app line defines the path where the HTML5/JavaScript/CSS frontend application code can be found in.
+
+`app = "/var/iptvx/app/app.html"`
+
+### data
+
+Defines where the EPG data and channel logos are stored in. The directory should contain an _epg_ and a _logo_ subdirectory.
+
+`data = "/var/iptvx/data"`
+
+### width and height
+
+Define the width and the height of the window the application works in. The default value by the application _1280x720_ or 720p HD. If you want the window smaller or larger (e.g. 1080p or 2160p) you can define that with these variables.
+
+`width = 1280`
+
+`height = 720`
+
+## channels.conf
