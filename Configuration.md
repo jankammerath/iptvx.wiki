@@ -24,7 +24,7 @@ Defines where the EPG data and channel logos are stored in. The directory should
 
 ### width and height
 
-Define the width and the height of the window the application works in. The default value by the application _1280x720_ or 720p HD. If you want the window smaller or larger (e.g. 1080p or 2160p) you can define that with these variables.
+Define the width and the height of the window the application works in. If you want the window smaller or larger (e.g. 1080p or 2160p) you can define that with these variables. If you uncomment or leave out these values, the application will automatically use the full size of your screen. That is also the recommended approach and therefore these values are by default disabled.
 
 `width = 1280`
 
