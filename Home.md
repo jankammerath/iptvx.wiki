@@ -1,3 +1,7 @@
+iptvx is an IPTV player and streamer for Linux written in C using WebKit as a platform for its OSD. The LibVLC library is used for streaming and playback of video and audio. All graphics from the stream as well as from the OSD are merged together using the SDL library. With SDL iptvx supports hardware and software acceleration as well as OpenGL. The libconfig library is used for the iptvx configuration files. EPG data can be imported using remote XML files from webservers or local storage using libcurl and are parsed with libxml2. 
+
+## Where to start
+
 This wiki covers help on how to use iptvx as well as installation and configuration instructions. It is intended to be used by users seeking advise on how to obtain, install, configure and use iptvx on their own systems.
 
 * [Installation](Installation) instructions for your system
